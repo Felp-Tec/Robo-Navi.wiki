@@ -1,1 +1,5 @@
-<img width="1426" height="830" alt="Captura de tela 2026-11-05 192622" src="https://github.com/user-attachments/assets/be597b10-2772-4f0f-a46f-2721dcc39baa" />
+Este robo pode ser alimentado com tenção entre 7.2v á 9v. 
+**Atenção** Neste projeto podemos usar 6 pilhas AA ou 2 Baterias de ion
+
+
+<img width="426" height="230" alt="alimentacao-Robonav" src="https://github.com/user-attachments/assets/090b9dea-e448-4d5e-b1d1-c7e33c7e7dc8" />
